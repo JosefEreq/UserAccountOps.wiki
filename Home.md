@@ -1,4 +1,4 @@
-Script is customizable by settings in CSV config file.
+Script is customizable by settings in the CSV config file.
 
 Specify encryption key in both scripts and service account in back-end script.
 
