@@ -1,6 +1,6 @@
 Script is customizable by settings in the CSV config files.
 
-Specify encryption key in both scripts.
+Read encryption key in both app and back-end script.
 
 Management of secondary account type(e.g. admin accounts) is not enabled. Set it up in the app and back-end script, the same way as the first account type.
 
