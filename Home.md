@@ -2,10 +2,13 @@ The application and script has been thoroughly tested in Powershell 4 and 5 and 
 
 Operating admin user must have permission to read password hash and encryption key(for encrypting new/operated user's plain-txt temporary pw) files on for example a share. This is used as an extra verification on top of required access for output file location.
 I advice you grant access for the same security groups granted app-access and specified in the config file. 
+Full audit txt-logging with admin user and date.
 
 Options/settings are customizable in the settings in the CSV config files. Specify access and fallback groups in the config files and restrict access for the config file location to the same groups.
 
-This script-app enables deletion, disabling, clearing lockout, enabling, setting or reseting account expiration date, forcing reset och setting password, 
+The app enables deletion, disabling, enabling, clearing lockout, setting or reseting account expiration date, forcing reset och setting password.
+
+You can use the logg file to be picked up from any back-end script for further account proccessing. 
 
 App outputs the current status of a searched user, for example when disabled, account expiration date and lock status/time.
 
@@ -16,7 +19,7 @@ For enabling a user you have the options to clear any attribute, for example des
 For disabling an account you have the options to move the account, stamping its description and with an optional timestamp, and clearing any attribut. 
 It outputs all input data when done, to be used for example my back-end script CreateMailbox, which is versatile.
 
-You get prompted for verification when deleting a user, and can generate a output file, for example audit logging. Operating admin is specified in output file.
+You get prompted for verification when deleting a user.
 
 You can either generate a random password or enforce a password change.
 Account expiration date can be cleared or set.
