@@ -1,6 +1,6 @@
 The application and script has been thoroughly tested in Powershell 4 and 5 and on Citrix and RDP/Windows Server.
 
-Operating admin user must have permission to read password hash and encryption key(for removing new/operated user plain-txt temporary pw) files on for example share location. This is used as an extra verification on top of required access for output file location.
+Operating admin user must have permission to read password hash and encryption key(for encrypting new/operated user plain-txt temporary pw) files on for example share location. This is used as an extra verification on top of required access for output file location.
 I advice you grant access for the same security groups granted app-access and specified in the config file. 
 
 Options/settings are customizable in the settings in the CSV config files.
