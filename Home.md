@@ -1,11 +1,13 @@
 The application and script has been thoroughly tested in Powershell 4 and 5 and on Citrix and RDP/Windows Server.
 
-Operating admin user must have permission to read password hash and encryption key(for removing operated user plaint-txt pw) files for example share location. I advice you grant access for the same built-in access groups as specified in the config-file.
-This script-app enables deletion, disabling, renabling, password change, setting or reseting account expiration date, forcing reseting och setting password, 
-
-App outputs the current status of a searched user, for example when disabled, account expiration date and lock status/time.
+Operating admin user must have permission to read password hash and encryption key(for removing operated user plaint-txt pw) files on for example share location. This is used as an extra verification on top of required access for output file location.
+I advice you grant access for the same security groups granted app-access and specified in the config file. 
 
 Options/settings are customizable in the settings in the CSV config files.
+
+This script-app enables deletion, disabling, clearing lockout, enabling, setting or reseting account expiration date, forcing reset och setting password, 
+
+App outputs the current status of a searched user, for example when disabled, account expiration date and lock status/time.
 
 Accounts can be unlocked from the app.
 
@@ -14,7 +16,7 @@ For enabling a user you have the options to clear any attribute, for example des
 For disabling an account you have the options to move the account, stamping its description and with an optional timestamp, and clearing any attribut. 
 It outputs all input data when done, to be used for example my back-end script CreateMailbox, which is versatile.
 
-You get prompted for verification when deleting a user.
+You get prompted for verification when deleting a user, and can generate a output file, for example audit logging. Operating admin is specified in output file.
 
 You can either generate a random password or enforce a password change.
 Account expiration date can be cleared or set.
