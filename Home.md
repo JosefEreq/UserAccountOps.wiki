@@ -14,8 +14,6 @@ In the config file you have the option to generate a output file for each operat
 
 App displays the current status of an searched user, for example when disabled, account expiration date and lock status/time.
 
-Accounts can be unlocked from the app.
-
 For enabling a user you have the options to clear any attribute, for example description, moving the account and each admin can choose to enforce a password change when enabling a user.
 
 For disabling an account you have the options to move the account, stamping its description and with an optional timestamp, and clearing any attribut. 
