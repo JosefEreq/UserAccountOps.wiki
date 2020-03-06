@@ -1,6 +1,10 @@
 Script is customizable by settings in the CSV config files.
 
-Read encryption key in both app and back-end script.
+This script 
+
+User must have permission to read password hash and encryption key(for removing operated user plaint-txt pw) files for example share location. I advice you grant access for the same built-in access groups as specified in the config-file.
+
+
 
 Management of secondary account type(e.g. admin accounts) is not enabled. Set it up in the app and back-end script, the same way as the first account type.
 
