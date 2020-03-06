@@ -14,6 +14,8 @@ For enabling a user you have the options to clear any attribute, for example des
 For disabling an account you have the options to move the account, stamping its description and with an optional timestamp, and clearing any attribut. 
 It outputs all input data when done, to be used for example my back-end script CreateMailbox, which is versatile.
 
+You get prompted for verification when deleting a user.
+
 You can either generate a random password or enforce a password change.
 Account expiration date can be cleared or set.
 
