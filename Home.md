@@ -5,7 +5,7 @@ All options/settings are customizable in the settings in the CSV config files.
 
 App outputs the current status of a searched user, for example when disabled, account expiration date and lock status/time.
 
-Account can be unlocked from the app.
+Accounts can be unlocked from the app.
 
 Operating admin user must have permission to read password hash and encryption key(for removing operated user plaint-txt pw) files for example share location. I advice you grant access for the same built-in access groups as specified in the config-file.
 This script-app enables deletion, disabling, renabling, password change, setting or reseting account expiration date, forcing reseting och setting password, 
