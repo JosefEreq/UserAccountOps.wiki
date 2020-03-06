@@ -8,16 +8,15 @@ Options/settings are customizable in the settings in the CSV config files. Speci
 
 The app enables deletion, disabling, enabling, clearing lockout, setting or reseting account expiration date, forcing reset och setting password.
 
-You can use the logg file to be picked up from any back-end script for further account proccessing. 
+You can use the logg file to be picked up from any back-end script for further account proccessing. All input date are present in the output file.
 
-App outputs the current status of a searched user, for example when disabled, account expiration date and lock status/time.
+App displays the current status of an searched user, for example when disabled, account expiration date and lock status/time.
 
 Accounts can be unlocked from the app.
 
-For enabling a user you have the options to clear any attribute, for example description, moving the account, enforce a password change and when done exeuting outputing the input data to any ntfs location to be used by a back-end script.
+For enabling a user you have the options to clear any attribute, for example description, moving the account, enforce a password change.
 
 For disabling an account you have the options to move the account, stamping its description and with an optional timestamp, and clearing any attribut. 
-It outputs all input data when done, to be used for example my back-end script CreateMailbox, which is versatile.
 
 You get prompted for verification when deleting a user.
 
