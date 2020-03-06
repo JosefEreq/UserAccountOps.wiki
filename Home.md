@@ -2,7 +2,7 @@ The application and script has been tested in Powershell 4 and 5 on Citrix/RDP, 
 
 Operating admin user must have permission to read password hash and encryption key(for encrypting new/operated user's plain-txt temporary pw) files on for example a share. This is used as an extra verification on top of required access for output file share/location.
 I advice you grant access for the same security groups granted app-access and specified in the config file. 
-Full audit txt-logging with admin user and date.
+There's audit txt-logging with admin user and date.
 
 Options/settings are customizable in the settings in the CSV config files. Specify access and fallback groups in the config files and restrict access for the config file location to the same groups.
 
