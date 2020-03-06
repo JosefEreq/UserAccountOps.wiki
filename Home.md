@@ -1,6 +1,23 @@
-Script is customizable by settings in the CSV config files.
+Options/settings are customizable in the settings in the CSV config files.
+
+App outputs the current status of a searched user, for example when disabled, account expiration date and lock status/time.
+
+Account can be unlocked from the app.
 
 Operating admin user must have permission to read password hash and encryption key(for removing operated user plaint-txt pw) files for example share location. I advice you grant access for the same built-in access groups as specified in the config-file.
+This script-app enables deletion, disabling, renabling, password change, setting or reseting account expiration date, forcing reseting och setting password, 
+
+Renabling the user gives you the options to clear any attribute, for example description, moving the account, when done exeuting, outputing the input data to any ntfs location to be used by a back-end script and enforce a password change on enable.
+
+Disabling an account also give has the options to move the account, stamping its description and an optional timestamp, and/or clearing any attribut. 
+It outputs all input data when done, to be used for example my back-end script CreateMailbox, which is versatile.
+
+You can either generate a random password or enforce a password change.
+Account expiration date can be cleared or set.
+
+
+You can specify allowed account expirate date range in the config files. 
+Also specify access and fallback groups in the config files and restrict access for the config file location to the same groups.
 
 
 Management of secondary account type(e.g. admin accounts) is not enabled. Set it up in the app and back-end script, the same way as the first account type.
