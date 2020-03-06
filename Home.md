@@ -3,7 +3,7 @@ The application and script has been thoroughly tested in Powershell 4 and 5 and 
 Operating admin user must have permission to read password hash and encryption key(for encrypting new/operated user's plain-txt temporary pw) files on for example a share. This is used as an extra verification on top of required access for output file location.
 I advice you grant access for the same security groups granted app-access and specified in the config file. 
 
-Options/settings are customizable in the settings in the CSV config files.
+Options/settings are customizable in the settings in the CSV config files. Specify access and fallback groups in the config files and restrict access for the config file location to the same groups.
 
 This script-app enables deletion, disabling, clearing lockout, enabling, setting or reseting account expiration date, forcing reset och setting password, 
 
@@ -21,10 +21,7 @@ You get prompted for verification when deleting a user, and can generate a outpu
 You can either generate a random password or enforce a password change.
 Account expiration date can be cleared or set.
 
-
 You can specify allowed account expirate date range in the config files. 
-Also specify access and fallback groups in the config files and restrict access for the config file location to the same groups.
-
 
 Management of secondary account type(e.g. admin accounts) has a button and somewhat prepared, but needs setting up in the app and back-end script, the same way as the first account type. 
 The button is greyed and need to be enabled.
