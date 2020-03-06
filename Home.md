@@ -6,6 +6,8 @@ Full audit txt-logging with admin user and date.
 
 Options/settings are customizable in the settings in the CSV config files. Specify access and fallback groups in the config files and restrict access for the config file location to the same groups.
 
+The scope of user administration is defined by Organizational Unit, and specified in the config file.
+
 The app enables deletion, disabling, enabling, clearing lockout, setting or reseting account expiration date, forcing reset och setting password.
 
 You can use the logg file to be picked up from any back-end script for further account proccessing. All input date are present in the output file.
@@ -14,7 +16,7 @@ App displays the current status of an searched user, for example when disabled, 
 
 Accounts can be unlocked from the app.
 
-For enabling a user you have the options to clear any attribute, for example description, moving the account, enforce a password change.
+For enabling a user you have the options to clear any attribute, for example description, moving the account and each admin can choose to enforce a password change when enabling a user.
 
 For disabling an account you have the options to move the account, stamping its description and with an optional timestamp, and clearing any attribut. 
 
