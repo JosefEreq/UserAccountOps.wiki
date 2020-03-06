@@ -1,6 +1,7 @@
 The application and script has been thoroughly tested in Powershell 4 and 5 and on Citrix and RDP/Windows Server.
 
-Options/settings are customizable in the settings in the CSV config files.
+All options/settings are customizable in the settings in the CSV config files.
+
 
 App outputs the current status of a searched user, for example when disabled, account expiration date and lock status/time.
 
