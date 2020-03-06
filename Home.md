@@ -10,7 +10,7 @@ The scope of user administration is defined by Organizational Unit, and specifie
 
 The app enables deletion, disabling, enabling, clearing lockout, setting or reseting account expiration date, forcing reset och setting password.
 
-You can use the logg file to be picked up from any back-end script for further account proccessing. All input date are present in the output file.
+You have the option to generate a out file for each operation, when the back-end script's done executing, for further account proccessing by another back-end script. All input date are present in the output file.
 
 App displays the current status of an searched user, for example when disabled, account expiration date and lock status/time.
 
