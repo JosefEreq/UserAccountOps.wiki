@@ -4,6 +4,7 @@ Operating admin user must have permission to read password hash and encryption k
 I advice you grant credential/key-access for the same security group as app-access granted group specified in the config file. This serves as extra security on top of required access on output file share/location.
 
 Audit logging is built in the back-end script, including admin user and timestamp.
+
 The scope of users to administer is defined by Organizational Unit, and specified in AppADSettings.csv.
 
 Options/settings are customizable in the CSV config files. Specify access and fallback groups in the config files and restrict access for the config file location to the same groups.
