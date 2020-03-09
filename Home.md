@@ -7,7 +7,7 @@ Audit logging is built in the back-end script, including admin user and timestam
 
 Options/settings are customizable in the CSV config files. Specify access and fallback groups in the config files and restrict access for the config file location to the same groups.
 
-The scope of user administration is defined by Organizational Unit, and specified in the config file.
+The scope of users to administer is defined by Organizational Unit, and specified in the config file.
 
 The app enables deletion, disabling, enabling, clearing lockout, setting or reseting account expiration date, forcing reset och setting password.
 
