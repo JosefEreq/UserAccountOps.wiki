@@ -5,7 +5,7 @@ I advice you grant credential/key-access for the same security group as app-acce
 
 Audit logging is built in the back-end script, including admin user and timestamp.
 
-Options/settings are customizable in the settings in the CSV config files. Specify access and fallback groups in the config files and restrict access for the config file location to the same groups.
+Options/settings are customizable in the CSV config files. Specify access and fallback groups in the config files and restrict access for the config file location to the same groups.
 
 The scope of user administration is defined by Organizational Unit, and specified in the config file.
 
