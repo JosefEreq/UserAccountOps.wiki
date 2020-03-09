@@ -4,10 +4,9 @@ Operating admin user must have permission to read password hash and encryption k
 I advice you grant credential/key-access for the same security group as app-access granted group specified in the config file. 
 
 Audit logging is built in the back-end script, including admin user and timestamp.
+The scope of users to administer is defined by Organizational Unit, and specified in the config file.
 
 Options/settings are customizable in the CSV config files. Specify access and fallback groups in the config files and restrict access for the config file location to the same groups.
-
-The scope of users to administer is defined by Organizational Unit, and specified in the config file.
 
 The app enables deletion, disabling, enabling, clearing lockout, setting or reseting account expiration date and forcing reset och setting password.
 
