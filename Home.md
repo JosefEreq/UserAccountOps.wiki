@@ -9,7 +9,7 @@ The scope of users to administer is defined by Organizational Unit, and specifie
 
 Options/settings are customizable in the CSV config files. Specify access and fallback groups in the config files and restrict access for the config file location to the same groups.
 
-The app enables deletion, disabling, enabling, clearing lockout, setting or reseting account expiration date and forcing reset or setting password.
+The app enables deletion, disabling, enabling, clearing lockout, setting or reseting account expiration date and setting or forcing reset of password.
 
 In the config file you have the option to generate a output file for each operation executed by the back-end script, for further account proccessing by another back-end script. All input date are present in the output file.
 
