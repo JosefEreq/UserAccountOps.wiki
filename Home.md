@@ -24,8 +24,7 @@ You get prompted for verification when deleting an account.
 You can generate a random password or enforce a password change on accounts.
 
 Account expiration date can be cleared or set.
-
-You can specify maximum allowed account expirate date in the config files. 
+You can configure maximum allowed account expirate date in the config files. 
 
 Management of secondary account type(e.g. admin accounts) has a greyed out button and is somewhat prepared, but needs setting up in the app and back-end script, the same way as the first account type. 
 
