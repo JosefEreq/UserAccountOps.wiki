@@ -9,7 +9,7 @@ Options/settings are customizable in the CSV config files. Specify access and fa
 
 The scope of users to administer is defined by Organizational Unit, and specified in the config file.
 
-The app enables deletion, disabling, enabling, clearing lockout, setting or reseting account expiration date, forcing reset och setting password.
+The app enables deletion, disabling, enabling, clearing lockout, setting or reseting account expiration date and forcing reset och setting password.
 
 In the config file you have the option to generate a output file for each operation executed by the back-end script, for further account proccessing by another back-end script. All input date are present in the output file.
 
