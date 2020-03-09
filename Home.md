@@ -1,6 +1,6 @@
 The application and script has been tested in Powershell 4 and 5 on Citrix/RDP, Windows Server 2012 R2/2016.
 
-Operating admin user must have permission to read password hash and encryption key(for encrypting operated user's temporary password) files on for example a share. This is used as an extra verification on top of required access on output file share/location.
+Operating admin user must have permission to read password hash and encryption key(for encrypting operated user's temporary password) files on for example a share. This is used as an extra verification on top of required access on output-file share/location.
 I advice you grant access for the same security groups as granted app-access specified in the config file. 
 
 Audit logging is built in the back-end script, including admin user and timestamp.
