@@ -15,13 +15,14 @@ In the config file you have the option to generate a output file for each operat
 App displays the current status of an searched user, for example when disabled, account expiration date and lock status/time. 
 To display timestamp of disabled users you need to add a timestamp on users description field when you disable them. Specify your applied format for the description field in the config files. There are two settings for this, in case you apply different formats for when disabling users manually and by batch.
 
-For enabling a user you have the options to clear any attribute, for example description, moving the account and each admin can choose to enforce a password change when enabling a user.
+For enabling an account you can configure the options to clear any attribute, for example description, moving the account and each admin can choose to enforce a password change when enabling a user.
 
-For disabling an account you have the options to move the account, stamping its description and with an optional timestamp, and clearing any attribut. 
+For disabling an account you can configure the options to move the account, stamping its description and with an optional timestamp, and clearing any attribut. 
 
-You get prompted for verification when deleting a user.
+You get prompted for verification when deleting an account.
 
-You can either generate a random password or enforce a password change.
+You can generate a random password or enforce a password change on accounts.
+
 Account expiration date can be cleared or set.
 
 You can specify maximum allowed account expirate date in the config files. 
