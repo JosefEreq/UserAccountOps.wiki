@@ -13,7 +13,7 @@ The app enables deletion, disabling, enabling, clearing lockout, setting or rese
 
 In the config file you have the option to generate a output file for each operation executed by the back-end script, for further account proccessing by another back-end script. All input date are present in the output file.
 
-App displays the current status of an searched user, for example when disabled(If you timestamp disabled user's description field), account expiration date and lock status/time.
+App displays the current status of an searched user, for example when disabled(If you apply timestamps to the description field of disabled user's), account expiration date and lock status/time.
 
 For enabling a user you have the options to clear any attribute, for example description, moving the account and each admin can choose to enforce a password change when enabling a user.
 
