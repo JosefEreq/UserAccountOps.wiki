@@ -18,9 +18,9 @@ App displays the current status of an searched user, for example when disabled, 
 To display timestamp of disabled users you need to add a timestamp on users description field when you disable them. Specify your applied format for the description field in the config files. 
 The back-end script sets the user description with a timestamp and optional text, if enabled in the config file. (There's also the option "InactiveStamp" in the config file, in case you disable users for inactivity and timestamp their description field in another format/text.)
 
-For enabling an account you can configure the options to clear any attribute, for example description, moving the account and each admin can choose to enforce a password change when enabling a user.
+For enabling an account you can configure the options to clear any attribute, for example description and moving the account, and each admin can choose to enforce a password change when enabling a user.
 
-For disabling an account you can configure the options to move the account, stamping its description and with an optional timestamp, and clearing any attribut. 
+For disabling an account you can configure the options to move the account, adding text the description with an optional timestamp and clearing any attribut. 
 
 Admins get prompted for verification when deleting an account.
 
