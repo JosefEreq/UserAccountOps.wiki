@@ -20,7 +20,7 @@ The back-end script sets the user description with a timestamp and optional text
 
 For enabling an account you can configure the options to clear any attribute, for example description and moving the account, and each admin can choose to enforce a password change when enabling a user.
 
-For disabling an account you can configure the options to move the account, adding text the description with an optional timestamp and clearing any attribut. 
+For disabling an account you can configure the options to move the account, adding text to the description with an optional timestamp and clearing any attribut. 
 
 Admins get prompted for verification when deleting an account.
 
