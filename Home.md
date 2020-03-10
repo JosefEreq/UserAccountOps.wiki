@@ -16,7 +16,9 @@ In the config file you have the option to generate a output file for each operat
 App displays the current status of an searched user, for example when disabled, account expiration date and lock status/time. 
 
 To display timestamp of disabled users you need to add a timestamp on users description field when you disable them. Specify your applied format for the description field in the config files. 
-The back-end script sets the user description with a timestamp and optional text, if enabled in the config file. There's another option "InactiveStamp" in the config file, which can be set with a text/date format in case you disable users for inactivity and timestamp their description field.
+The back-end script sets the user description with a timestamp and optional text, if enabled in the config file. 
+
+There's another option "InactiveStamp" in the config file, which can be set with a text/date format in case you disable users for inactivity and timestamp their description field.
 
 For enabling an account you can configure the options to clear any attribute, for example description, moving the account and each admin can choose to enforce a password change when enabling a user.
 
