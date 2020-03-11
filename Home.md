@@ -11,7 +11,7 @@ Options/settings are customizable in the CSV config files. Specify access and fa
 
 The app enable admins to delete, disable, enable, clear lockout, set or reset account expiration date and set or force reset of password.
 
-In config file AppADSettings.csv you have the option to generate a output file for each operation executed by the back-end script, for further account proccessing by another back-end script. All input date are present in the output file.
+In config file AppADSettings.csv you have the option to generate a output file for each operation executed by the back-end script, for further account proccessing by another back-end script. All input date are present in the 2nd output file.
 
 App displays the current status of an searched user, for example when disabled, account expiration date and lock status/time. 
 
