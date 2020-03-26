@@ -7,9 +7,9 @@ Audit logging is built in the back-end script, including admin user and timestam
 
 The scope of users to administer is defined by Organizational Unit, and specified in AppADSettings.csv.
 
-Options/settings are customizable in the CSV config files. Specify access and fallback groups in AppADSettings.csv, and restrict read access for the config files and write/modify access for output file locations to the same groups.
+Options/settings are customizable in the CSV config files. Specify access and fallback groups in AppADSettings.csv, and restrict NTFS read access for the config files and write/modify access for output file locations to the same groups.
 
-There's a authorization-function inside the app, which is just a visible way to show the admin user if they are missing access group membership. The above mentionewd NTFS-permissions for the output location is how you actually secure authorized usage.
+There's a authorization-function inside the app, which is just a visible way to show the admin user if they are missing access group membership. The above mentioned NTFS-permissions for the output location is how you actually secure authorized usage.
 
 The app enable admins to delete, disable, enable, clear lockout, set or reset account expiration date and set or force reset of password.
 
