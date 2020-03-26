@@ -9,7 +9,7 @@ The scope of users to administer is defined by Organizational Unit, and specifie
 
 Options/settings are customizable in the CSV config files. Specify access and fallback groups in AppADSettings.csv, and restrict read access for the config files and write/modify access for output file locations to the same groups.
 
-The authorization-function inside the app is just a visible way to show the admin user if they are missing access group membership. The NTFS-permissions mentioned above is how you actually secure authorized usage.
+Theres a authorization-function inside the app, which is just a visible way to show the admin user if they are missing access group membership. The NTFS-permissions mentioned above is how you actually secure authorized usage.
 
 The app enable admins to delete, disable, enable, clear lockout, set or reset account expiration date and set or force reset of password.
 
