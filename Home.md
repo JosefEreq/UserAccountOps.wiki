@@ -1,7 +1,7 @@
 The application and script has been tested in Powershell 4 and 5 on Citrix/RDP, Windows Server 2012 R2/2016.
 
 Operating admin user must have permission to read password hash and encryption key files, on for example a share. They are used for encrypting operated user's temporary password.
-I advice you grant credential/key-access for the same security group as app-access granted group specified in the config file. 
+Grant credential/key-access for the same security group as app-access granted group specified in the config file. 
 
 Audit logging is built in the back-end script, including admin user and timestamp.
 
