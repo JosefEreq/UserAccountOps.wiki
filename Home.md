@@ -3,8 +3,6 @@ The application and script has been tested in Powershell 4 and 5 on Citrix/RDP, 
 Operating admin users must read NTFS permission on password hash and encryption key files. They are used for encrypting operated user's temporary password.
 Grant credential/key-access for the same security group as admin access granted group specified in the config file. 
 
-Audit logging is built in the back-end script, including admin user and timestamp.
-
 The scope of users to administer is defined by Organizational Unit, and specified in AppADSettings.csv.
 
 Options/settings are customizable in the CSV config files. Specify access and fallback groups in AppADSettings.csv, and restrict NTFS read access for the config files and write/modify access for output file locations to the same groups.
