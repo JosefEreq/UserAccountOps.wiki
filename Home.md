@@ -1,6 +1,6 @@
 The application and script has been tested in Powershell 4 and 5 on Citrix/RDP, Windows Server 2012 R2/2016.
 
-Operating admin users must read NTFS permission on password hash and encryption key files. They are used for encrypting operated user's temporary password.
+Operating admin users must have read NTFS-permission on password hash and encryption key files. They are used for encrypting operated user's temporary password.
 Grant credential/key-access for the same security group as admin access granted group specified in the config file. 
 
 The scope of users to administer is defined by Organizational Unit, and specified in AppADSettings.csv.
