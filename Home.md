@@ -1,7 +1,5 @@
 The application and script has been tested in Powershell 4 and 5 on Citrix/RDP, Windows Server 2012 R2/2016.
 
-NOT for use in production, since it will require maintenance further on and lacks secure audit logging!
-
 Operating admin users must have read NTFS-permission on password hash and encryption key files. They are used for encrypting operated user's temporary password.
 Grant credential/key-access for the same security group as admin access granted group specified in the config file. 
 
@@ -33,6 +31,7 @@ You can configure maximum allowed account expirate date in the config files.
 
 Management of secondary account type(e.g. admin accounts) has a greyed out button and is somewhat prepared, but needs setting up in the app and back-end script, the same way as the first account type. 
 
+There's no real audit logging in the app/back-end script.
 
 Compile UserAccOpsApp.ps1 into EXE. I use PS2EXE https://gallery.technet.microsoft.com/scriptcenter/PS2EXE-Convert-PowerShell-9e4e07f1 (Run with NoConsole parameter to build a Windows App without the Powershell console.)
 
