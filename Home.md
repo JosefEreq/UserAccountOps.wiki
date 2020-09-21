@@ -13,7 +13,7 @@ The scope of users/admins to manage is defined by OU in AppADSettings.csv.
 
 There are many other options/settings config files.
 
-There's a authorization-function inside the app, which is just a visible way to show the admin user if they're missing access group membership. The above mentioned NTFS-permission for the output location is how you actually secure authorized usage.
+There's a "authorization-function" inside the app, which is just a visible way to show the admin user if they're missing access group membership. The above mentioned NTFS-permission for the output location is how you actually secure authorized usage.
 
 The app enable admins to delete, disable, enable, clear lockout, set or reset account expiration date and set or force reset of password.
 
