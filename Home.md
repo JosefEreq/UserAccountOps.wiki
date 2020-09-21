@@ -21,7 +21,7 @@ It also shows the current status for the operated user, for example when disable
 Optionally: In config file AppADSettings.csv you have the option to specify a output file, separately for each operation executed by the back-end script, for further account proccessing by another script if you wish. The input file is then just renamed to the 2nd name when it has been processed.
 
 To display timestamp of disabled users you need to add a timestamp on users description field when you disable them. 
-The back-end script sets the users description with a timestamp and optional text when disabling them, if enabled in the config file. (There's also the option "InactiveStamp" in the config file, in case you disable your users for inactivity and stamp their description field differently.)
+The back-end script sets the users description with a timestamp and optional text when disabling them, if enabled in the config file. (There's also the option "InactiveStamp" in the config file, in case you also disable your users for inactivity but stamp their description field differently.)
 
 For enabling an account you can configure the options to clear any attribute, for example description and moving the account, and each admin can choose to enforce a password change when enabling a user.
 
