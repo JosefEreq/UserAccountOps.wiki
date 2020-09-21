@@ -1,11 +1,15 @@
 The application and script has been tested in Powershell 4 and 5 on Windows Server 2012 R2/2016.
 
-Operating admin users must have read NTFS-permission on hashed password and encryption key files. They are used for encrypting operated users temporary password.
+Specify the names of access and fallback groups and service account for the app/back-end script in AppADSettings.csv.
+Operating admin users must have read NTFS-permission on hashed service account password and encryption key files.
+Restrict the AD permission for the service account to only the app operations.
+The other hashed key is for encrypting operated users temporary password.
+
 Grant credential/key-access for the same security group as admin access granted group specified in the config file. 
 
 The scope of users to administer is defined by Organizational Unit, and specified in AppADSettings.csv.
 
-Options/settings are customizable in the CSV config files. Specify access and fallback groups in AppADSettings.csv, and restrict NTFS read access for the config files and write/modify access for output file locations to the same groups.
+There are many other options/settings config files. and restrict NTFS read access for the config files and write/modify access for output file locations to the same groups.
 
 There's a authorization-function inside the app, which is just a visible way to show the admin user if they are missing access group membership. The above mentioned NTFS-permission for the output location is how you actually secure authorized usage.
 
