@@ -32,6 +32,8 @@ For enabling an account you can configure the options to clear any attribute(e.g
 
 For disabling an account you can configure the options to move the account, adding text to the description with an optional timestamp and clearing any attribut.  
 
+The back-end script logs each operation to a text-file. Specify output path the in the config file.
+
 Look for other options/settings in the config files.
 
 Management of secondary account type(e.g. admin accounts) has a greyed out button and is somewhat prepared, but needs setting up in the app and back-end script, the same way as the first account type. 
