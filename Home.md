@@ -16,6 +16,13 @@ There's a "authorization-function" inside the app, which is just a visible way t
 The app enable admins to delete, disable, enable, clear lockout, set or reset account expiration date and set or force reset of password.
 It also shows the current status for the operated user, for example when disabled, account expiration date and lock status/time. 
 
+Admins get prompted for verification when deleting an account.
+
+Admins can generate a random password or enforce a password change on accounts.
+
+Admins can set or clear account expiration date.
+You can configure maximum allowed account expirate date in the config files.
+
 Optionally: In config file AppADSettings.csv you have the option to specify a output file, separately for each operation executed by the back-end script, for further account proccessing by another script if you wish. The input file is then just renamed to the 2nd name when it has been processed.
 
 To display timestamp of disabled users you need to add a timestamp on users description field when you disable them. 
@@ -23,14 +30,7 @@ The back-end script sets the users description with a timestamp and optional tex
 
 For enabling an account you can configure the options to clear any attribute(e.g. description), moving the account, and each enable-operation allows the option to enforce a password change.
 
-For disabling an account you can configure the options to move the account, adding text to the description with an optional timestamp and clearing any attribut. 
-
-Admins get prompted for verification when deleting an account.
-
-Admins can generate a random password or enforce a password change on accounts.
-
-Admins can set or clear account expiration date.
-You can configure maximum allowed account expirate date in the config files. 
+For disabling an account you can configure the options to move the account, adding text to the description with an optional timestamp and clearing any attribut.  
 
 Look for other options/settings in the config files.
 
