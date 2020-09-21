@@ -4,6 +4,7 @@ Specify the names of access and fallback groups and service account for the app/
 Operating admin users must have read NTFS-permission on hashed service account password and encryption key files.
 
 The other hashed key is for encrypting operated users password.
+
 Restrict the AD permission for the service account to only the app operations.
 
 
