@@ -7,9 +7,11 @@ The other hashed key is for encrypting operated users password.
 
 Restrict the AD permission for the service account on the user target OU to only the app operations.
 
+Also restrict NTFS read access for the config files and write/modify access for output file locations, to the same groups.
+
 The scope of users/admins to manage is defined by OU in AppADSettings.csv.
 
-There are many other options/settings config files. and restrict NTFS read access for the config files and write/modify access for output file locations to the same groups.
+There are many other options/settings config files.
 
 There's a authorization-function inside the app, which is just a visible way to show the admin user if they are missing access group membership. The above mentioned NTFS-permission for the output location is how you actually secure authorized usage.
 
