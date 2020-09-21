@@ -28,9 +28,9 @@ For enabling an account you can configure the options to clear any attribute(e.g
 
 For disabling an account you can configure the options to move the account, adding text to the description with an optional timestamp and clearing any attribut.  
 
-The back-end script logs each operation to a text-file. Specify output path the in the config file.
-
 The scope of users/admins to manage is defined by OU in the config file.
+
+The back-end script logs each operation to a text-file. Specify output path the in the config file.
 
 Look for other options/settings in each CSV-file.
 
