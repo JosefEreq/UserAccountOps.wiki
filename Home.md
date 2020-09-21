@@ -11,8 +11,6 @@ Also restrict NTFS read access for the config files and write/modify access for 
 
 The scope of users/admins to manage is defined by OU in AppADSettings.csv.
 
-There are many other options/settings config files.
-
 There's a "authorization-function" inside the app, which is just a visible way to show the admin user if they're missing access group membership. The above mentioned NTFS-permission for the output location is how you actually secure authorized usage.
 
 The app enable admins to delete, disable, enable, clear lockout, set or reset account expiration date and set or force reset of password.
@@ -33,6 +31,8 @@ Admins can generate a random password or enforce a password change on accounts.
 
 Admins can set or clear account expiration date.
 You can configure maximum allowed account expirate date in the config files. 
+
+There are many other options/settings config files.
 
 Management of secondary account type(e.g. admin accounts) has a greyed out button and is somewhat prepared, but needs setting up in the app and back-end script, the same way as the first account type. 
 
