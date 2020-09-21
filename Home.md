@@ -36,7 +36,7 @@ There are many other options/settings config files.
 
 Management of secondary account type(e.g. admin accounts) has a greyed out button and is somewhat prepared, but needs setting up in the app and back-end script, the same way as the first account type. 
 
-There's no real audit logging in the app/back-end script.
+There's no audit logging in the app/back-end script.
 
 Compile UserAccOpsApp.ps1 into EXE. I use PS2EXE https://gallery.technet.microsoft.com/scriptcenter/PS2EXE-Convert-PowerShell-9e4e07f1 (Run with NoConsole parameter to build a Windows App without the Powershell console.)
 
