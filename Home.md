@@ -1,14 +1,11 @@
 The application and script has been tested in Powershell 4 and 5 on Windows Server 2012 R2/2016.
 
-Specify the names of access and fallback groups and service account for the app/back-end script in AppADSettings.csv.
+Specify the names of app access and fallback groups, and service account for the app/back-end script in AppADSettings.csv.
 Operating admin users must have read NTFS-permission on hashed service account password and encryption key files.
 
 The other hashed key is for encrypting operated users password.
 
 Restrict the AD permission for the service account to only the app operations.
-
-
-Grant credential/key-access for the same security group as admin access granted group specified in the config file. 
 
 The scope of users to administer is defined by Organizational Unit, and specified in AppADSettings.csv.
 
