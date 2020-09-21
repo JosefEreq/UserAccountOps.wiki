@@ -5,7 +5,7 @@ Operating admin users must have read NTFS-permission on hashed service account p
 
 The other hashed key is for encrypting operated users password.
 
-Restrict the AD permission for the service account to only the app operations.
+Restrict the AD permission for the service account on the user target OU to only the app operations.
 
 The scope of users to administer is defined by Organizational Unit, and specified in AppADSettings.csv.
 
