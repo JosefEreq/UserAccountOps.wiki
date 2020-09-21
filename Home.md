@@ -32,7 +32,7 @@ Admins can generate a random password or enforce a password change on accounts.
 Admins can set or clear account expiration date.
 You can configure maximum allowed account expirate date in the config files. 
 
-There are many other options/settings config files.
+Look for other options/settings in the config files.
 
 Management of secondary account type(e.g. admin accounts) has a greyed out button and is somewhat prepared, but needs setting up in the app and back-end script, the same way as the first account type. 
 
