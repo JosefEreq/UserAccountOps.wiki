@@ -13,8 +13,9 @@ The scope of users/admins to manage is defined by OU in AppADSettings.csv.
 
 There's a "authorization-function" inside the app, which is just a visible way to show the admin user if they're missing access group membership. The above mentioned NTFS-permission for the output location is how you actually secure authorized usage.
 
-**The app enable admins to delete, disable, enable, clear lockout, set or reset account expiration date and force reset or set password on other users.
-It also shows the current status for the operated/selected user, for example when disabled, account expiration date and lock status/time.**
+
+### **The app enable admins to delete, disable, enable, clear lockout, set or reset account expiration date and force reset or set password on other users.
+### It also shows the current status for the operated/selected user, for example when disabled, account expiration date and lock status/time.**
 
 Admins get prompted for verification when deleting an account.
 
