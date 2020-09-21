@@ -34,7 +34,7 @@ For disabling an account you can configure the options to move the account, addi
 
 The back-end script logs each operation to a text-file. Specify output path the in the config file.
 
-Look for other options/settings in the config files.
+Look for other options/settings in each CSV-file.
 
 Management of secondary account type(e.g. admin accounts) has a greyed out button and is somewhat prepared, but needs setting up in the app and back-end script, the same way as the first account type. 
 
