@@ -17,9 +17,9 @@ There's a authorization-function inside the app, which is just a visible way to 
 
 The app enable admins to delete, disable, enable, clear lockout, set or reset account expiration date and set or force reset of password.
 
-The app displays the current status of an searched user, for example when disabled, account expiration date and lock status/time. 
+It shows the current status for the , for example when disabled, account expiration date and lock status/time. 
 
-In config file AppADSettings.csv you have the option to generate a output file for each operation executed by the back-end script, for further account proccessing by another back-end script. All input date are present in the 2nd output file.
+Optionally: In config file AppADSettings.csv you have the option to specify a output file, separately for each operation executed by the back-end script, for further account proccessing by another back-end script. All input date are present in the 2nd output file.
 
 To display timestamp of disabled users you need to add a timestamp on users description field when you disable them. 
 The back-end script sets the users description with a timestamp and optional text when disabling them, if enabled in the config file. (There's also the option "InactiveStamp" in the config file, in case you disable users for inactivity and timestamp their description field in another format/text.)
