@@ -16,7 +16,7 @@ There are many other options/settings config files.
 There's a "authorization-function" inside the app, which is just a visible way to show the admin user if they're missing access group membership. The above mentioned NTFS-permission for the output location is how you actually secure authorized usage.
 
 The app enable admins to delete, disable, enable, clear lockout, set or reset account expiration date and set or force reset of password.
-It shows the current status for the operated user, for example when disabled, account expiration date and lock status/time. 
+It also shows the current status for the operated user, for example when disabled, account expiration date and lock status/time. 
 
 Optionally: In config file AppADSettings.csv you have the option to specify a output file, separately for each operation executed by the back-end script, for further account proccessing by another script if you wish. The input file is then just renamed to the 2nd name when it has been processed.
 
