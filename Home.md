@@ -19,7 +19,7 @@ The app enable admins to delete, disable, enable, clear lockout, set or reset ac
 
 It shows the current status for the , for example when disabled, account expiration date and lock status/time. 
 
-Optionally: In config file AppADSettings.csv you have the option to specify a output file, separately for each operation executed by the back-end script, for further account proccessing by another script if you wish. The input file is then just renamed to the 2nd name, when it's done processed.
+Optionally: In config file AppADSettings.csv you have the option to specify a output file, separately for each operation executed by the back-end script, for further account proccessing by another script if you wish. The input file is then just renamed to the 2nd name, when it's processed.
 
 To display timestamp of disabled users you need to add a timestamp on users description field when you disable them. 
 The back-end script sets the users description with a timestamp and optional text when disabling them, if enabled in the config file. (There's also the option "InactiveStamp" in the config file, in case you disable users for inactivity and timestamp their description field in another format/text.)
