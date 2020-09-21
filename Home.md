@@ -9,8 +9,6 @@ _Restrict the AD permission for the service account on the user target OU to onl
 
 _Also restrict NTFS read access for the config files and write/modify access for output file locations, to the same groups._
 
-The scope of users/admins to manage is defined by OU in AppADSettings.csv.
-
 There's a "authorization-function" inside the app, which is just a visible way to show the admin user if they're missing access group membership. The above mentioned NTFS-permission for the output location is how you actually secure authorized usage.
 
 
@@ -31,6 +29,8 @@ For enabling an account you can configure the options to clear any attribute(e.g
 For disabling an account you can configure the options to move the account, adding text to the description with an optional timestamp and clearing any attribut.  
 
 The back-end script logs each operation to a text-file. Specify output path the in the config file.
+
+The scope of users/admins to manage is defined by OU in the config file.
 
 Look for other options/settings in each CSV-file.
 
