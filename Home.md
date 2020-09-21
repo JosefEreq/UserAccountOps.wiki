@@ -1,4 +1,4 @@
-The application and script has been tested in Powershell 4 and 5 on Windows Server 2012 R2/2016.
+**The application and script has been tested in Powershell 4 and 5 on Windows Server 2012 R2/2016.**
 
 Specify the names of app access and fallback groups, and service account for the app/back-end script in config file AppADSettings.csv.
 Operating admin users must have read NTFS-permission on hashed service account password and encryption key files.
