@@ -19,10 +19,7 @@ There's a "authorization-function" inside the app, which is just a visible way t
 
 Admins get prompted for verification when deleting an account.
 
-Admins can generate a random password or enforce a password change on accounts.
-
-Admins can set or clear account expiration date.
-You can configure maximum allowed account expirate date in the config files.
+You can restrict maximum allowed account expirate date in the config file.
 
 Optionally: In config file AppADSettings.csv you have the option to specify a output file, separately for each operation executed by the back-end script, for further account proccessing by another script if you wish. The input file is then just renamed to the 2nd name when it has been processed.
 
