@@ -37,6 +37,8 @@ The back-end script sets the users description with a timestamp and optional tex
 * You can restrict maximum allowed account expirate date in the config file.
 
 
+
+
 Management of secondary account type(e.g. admin accounts) has a greyed out button and is somewhat prepared, but needs setting up in the app and back-end script, the same way as the first account type. 
 
 There's no audit logging in the app/back-end script.
