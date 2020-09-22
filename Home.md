@@ -17,10 +17,6 @@ There's a "authorization-function" inside the app, which is just a visible way t
 
 Admins get prompted for verification when deleting an account.
 
-You can restrict maximum allowed account expirate date in the config file.
-
-Optionally: In config file AppADSettings.csv you have the option to specify a output file, separately for each operation executed by the back-end script, for further account proccessing by another script if you wish. The input file is then just renamed to the 2nd name when it has been processed.
-
 To display timestamp of disabled users you need to add a timestamp on users description field when you disable them. 
 The back-end script sets the users description with a timestamp and optional text when disabling them, if enabled in the config file. (There's also the option "InactiveStamp" in the config file, in case you also disable your users for inactivity but stamp their description field differently.)
 
@@ -31,6 +27,10 @@ The back-end script sets the users description with a timestamp and optional tex
 * The scope of users/admins to manage is defined by OU in the config file.
 
 * The back-end script logs each operation to a text-file. Specify output path the in the config file.
+
+* Optionally: In config file AppADSettings.csv you have the option to specify a output file, separately for each operation executed by the back-end script, for further account proccessing by another script if you wish. The input file is then just renamed to the 2nd name when it has been processed.
+
+* You can restrict maximum allowed account expirate date in the config file.
 
 
 
