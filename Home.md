@@ -15,6 +15,8 @@ There's a "authorization-function" inside the app, which is just a visible way t
 ### The app enable admins to delete, disable, enable, clear lockout, set or reset account expiration date and force reset or set password on other users.
 ### It also shows the current status for the operated/selected user, for example when disabled, account expiration date and lock status/time.
 
+Admins get the option to enforce a password change when enabling a user.
+
 Admins get prompted for verification when deleting an account.
 
 To display timestamp of disabled users you need to add a timestamp on users description field when you disable them. 
@@ -22,7 +24,7 @@ The back-end script sets the users description with a timestamp and optional tex
 
 ### Config file _important_ options:
 
-* For enabling an account you can configure the options to clear any attribute(e.g. description), moving the account, and each enable-operation allows the option to enforce a password change.
+* For enabling an account you can configure the options move accounts and clear any attribute(e.g. description).
 
 * For disabling an account you can configure the options to move the account, adding text to the description with an optional timestamp and clearing any attribut.  
 
