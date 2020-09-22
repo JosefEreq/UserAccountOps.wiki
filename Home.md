@@ -39,7 +39,7 @@ The back-end script sets the users description with a timestamp and optional tex
 
 
 
-There's a greyed out button for management of 2nd account type(e.g. admin accounts), but needs setting up in the app/back-end script and config file, the same way as user accounts. 
+There's a greyed out button for management of 2nd account type(e.g. admin accounts), but needs setting up in the scripts, the same way as user accounts. 
 
 There's no audit logging in the app/back-end script.
 
