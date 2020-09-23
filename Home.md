@@ -24,7 +24,7 @@ The back-end script sets the users description with a timestamp and optional tex
 
 Use Task Scheduler to trigger the back-end script when a output file is created or modified. Import the example file I provided(TaskUserAccOps.xml), and set output file path in the trigger and script path in the action. It also requires you to enable file audit(Object Access in Local Security Policy, and enable read/modify audit on the output-file folder.)
 
-### Config file options:
+### Config file settings:
 
 * For enabling an account you can configure the options move accounts and clear any attribute(e.g. description).
 
@@ -36,7 +36,7 @@ Use Task Scheduler to trigger the back-end script when a output file is created 
 
 * You can restrict maximum allowed account expirate date in the config file.
 
-* Optionally: In config file AppADSettings.csv you have the option to specify a output file, separately for each operation executed by the back-end script, for further account proccessing by another script if you wish. The input file is then just renamed to the 2nd name when it has been processed.
+* Optional: In config file AppADSettings.csv you have the option to specify a output file, separately for each operation executed by the back-end script, for further account proccessing by another script if you wish. The input file is then just renamed to the 2nd name when it has been processed.
 
 
 
