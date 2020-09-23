@@ -19,7 +19,7 @@ Admins get the option to enforce a password change when enabling a user.
 
 All passwords are automatically generated.(Defined in the app-script)
 
-Admins get prompted for verification when deleting an account.
+Admins get prompted for verification before deleting an account.
 
 To display timestamp of disabled users you need to add a timestamp on users description field when you disable them. 
 The back-end script sets the users description with a timestamp and optional text when disabling them, if enabled in the config file. (There's also the option "InactiveStamp" in the config file, in case you also disable your users for inactivity but stamp their description field differently.)
