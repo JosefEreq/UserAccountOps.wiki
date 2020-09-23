@@ -22,6 +22,8 @@ Admins get prompted for verification when deleting an account.
 To display timestamp of disabled users you need to add a timestamp on users description field when you disable them. 
 The back-end script sets the users description with a timestamp and optional text when disabling them, if enabled in the config file. (There's also the option "InactiveStamp" in the config file, in case you also disable your users for inactivity but stamp their description field differently.)
 
+Use Task Scheduler to trigger the back-end script when a output file is created or modified. Import the example file I provided(Eventlog-trigger.xml)
+
 ### Config file options:
 
 * For enabling an account you can configure the options move accounts and clear any attribute(e.g. description).
