@@ -1,7 +1,7 @@
 **The application and script has been tested in Powershell 4 and 5 on Windows Server 2012 R2/2016. It requires the Active Directory PS-module. You could publish it as a virtual app on a server with the module installed.**
 
 _Specify the names of app access and fallback groups, and service account for the app/back-end script in config file AppADSettings.csv._
-_Operating admin users must have read NTFS-permission on hashed service account password and encryption key files._
+_Operating admin users must have read NTFS-permission on encryption key file. Do NOT grant them access to the hashed service account password-file._
 
 _The other hashed key is for encrypting operated users password._
 
