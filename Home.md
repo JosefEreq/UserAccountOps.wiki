@@ -36,7 +36,7 @@ Use Task Scheduler to trigger the back-end script when a output file is created 
 
 * You can restrict maximum allowed account expirate date in the config file.
 
-* Optional: In the config file you have the option to specify a output file, separately for each operation executed by the back-end script, for further account proccessing by another script if you wish. The input file is then just renamed to the 2nd name when it has been processed.
+* Optional: In the config file you have the option to specify a 2nd output file, separately for each operation executed by the back-end script, for further account proccessing by another script if you wish. The input file is then just renamed to the 2nd name when it has been processed.
 
 
 
