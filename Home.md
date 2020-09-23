@@ -42,7 +42,7 @@ Use Task Scheduler to trigger the back-end script when a output file is created 
 
 There's a greyed out button for management of 2nd account type(e.g. admin accounts), but needs setting up in the scripts, the same way as user accounts. 
 
-There's no possibility for audit logging in either of the script.
+There's no possibility for audit logging for either of the script.
 
 Compile UserAccOpsApp.ps1 into EXE. I use PS2EXE https://gallery.technet.microsoft.com/scriptcenter/PS2EXE-Convert-PowerShell-9e4e07f1 (Run with NoConsole parameter to build a Windows App without the Powershell console.)
 
