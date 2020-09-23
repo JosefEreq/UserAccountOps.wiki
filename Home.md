@@ -26,9 +26,9 @@ Use Task Scheduler to trigger the back-end script when a output file is created 
 
 ### Config file settings:
 
-* For enabling an account you can configure the options move accounts and clear any attribute(e.g. description).
+* For enabling an account you can configure the options _move accounts_ and _clear any attribute_(e.g. description).
 
-* For disabling an account you can configure the options to move the account, adding text to the description with an optional timestamp and clearing any attribut.  
+* For disabling an account you can configure the options to _move the account_, _add text to the description with an optional timestamp_ and _clearing any attribut_.  
 
 * The scope of users/admins to manage is defined by OU in the config file.
 
