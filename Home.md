@@ -5,7 +5,7 @@ _Operating admin users must have read NTFS-permission on encryption key file. Do
 
 _The other hashed key is for encrypting operated users password._
 
-_Restrict the AD permission for the service account on the user target OUs to only the app operations._
+_Restrict the AD permissions for the service account on the user target OUs to only the app operations._
 
 _Also restrict NTFS read access for the config files and write/modify access for output file locations, to the same groups._
 
