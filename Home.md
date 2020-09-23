@@ -17,6 +17,8 @@ There's a "authorization-function" inside the app, which is just a visible way t
 
 Admins get the option to enforce a password change when enabling a user.
 
+Admins can not manually generate password for users.
+
 Admins get prompted for verification when deleting an account.
 
 To display timestamp of disabled users you need to add a timestamp on users description field when you disable them. 
