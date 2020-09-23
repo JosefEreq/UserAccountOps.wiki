@@ -17,7 +17,7 @@ There's a "authorization-function" inside the app, which is just a visible way t
 
 Admins get the option to enforce a password change when enabling a user.
 
-All passwords are automatically generated.(Defined in the app-script)
+All passwords are automatically generated(Defined in the app-script)
 
 Admins get prompted for verification before deleting an account.
 
