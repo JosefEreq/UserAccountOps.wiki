@@ -5,7 +5,7 @@ _Operating admin users must have read NTFS-permission to the encryption key file
 
 _The encrypting key is used for operated users password._
 
-_Restrict NTFS read access for the config files and write/modify access for output file locations to the access and fallback groups._
+_Restrict NTFS read-access on the config files and write/modify-access on output file locations to the access and fallback groups._
 
 _Restrict the AD permissions for the service account on the user target OUs to only the app operations/attributes._
 
