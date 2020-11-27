@@ -5,9 +5,9 @@ _Operating admin users must have read NTFS-permission to the encryption key file
 
 _The encrypting key is used for operated users password._
 
-_Restrict the AD permissions for the service account on the user target OUs to only the app operations/attributes._
+_Restrict NTFS read access for the config files and write/modify access for output file locations to the access and fallback groups._
 
-_Also restrict NTFS read access for the config files and write/modify access for output file locations, to the same groups._
+_Restrict the AD permissions for the service account on the user target OUs to only the app operations/attributes._
 
 There's a "authorization-function" inside the app, which is just a visible way to show the admin user if they're missing access group membership. The above mentioned NTFS-permission for the output location is how you actually secure authorized usage.
 
@@ -22,7 +22,7 @@ All passwords are automatically generated(Defined in the app-script)
 Admins get prompted for verification before deleting an account.
 
 To display timestamp of disabled users you need to add a timestamp on users description field when you disable them. 
-The back-end script sets the users description with a timestamp and optional text when disabling them, if enabled in the config file. (There's also the option "InactiveStamp" in the config file, in case you also disable your users for inactivity but stamp their description field differently.)
+The back-end script sets the users description with a timestamp and optional text when disabling them, if enabled in the config file. (There's also the option "InactiveStamp" in the config file, in case you also disable your users for inactivity and stamp their description field differently.)
 
 You can use Task scheduler to trigger the back-end script when a output file is created or modified. Import the example file I provided(TaskUserAccOps.xml), and set output file path in the trigger and script path in the action. It also requires you to enable file audit(Object Access in Local Security Policy, and enable read/modify audit on the output-file folder.)
 
@@ -44,7 +44,7 @@ You can use Task scheduler to trigger the back-end script when a output file is 
 
 There's a greyed out button for management of 2nd account type(e.g. admin accounts), but needs setting up in the scripts, the same way as user accounts. 
 
-There's no possibility for audit logging for either of the script.
+There's no possibility for audit logging in the two scripts.
 
 Compile UserAccOpsApp.ps1 into EXE. I use PS2EXE https://gallery.technet.microsoft.com/scriptcenter/PS2EXE-Convert-PowerShell-9e4e07f1 (Run with NoConsole parameter to build a Windows App without the Powershell console.)
 
